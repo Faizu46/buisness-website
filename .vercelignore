@@ -1,0 +1,10 @@
+# Prevent deploying unredacted original certificates containing personal information.
+# Once approved, legible redacted copies are verified, place them in public-certificates/
+# (or update this file intentionally) before exposing them publicly.
+certificates/
+
+# Local helper script (not needed in production)
+copy-editorial-images.sh
+
+# Legacy unused stock files (kept locally in git, excluded from public output)
+README.md
