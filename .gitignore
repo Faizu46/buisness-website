@@ -1,0 +1,12 @@
+# Local editor and environment files
+.vscode/
+.idea/
+.env
+.env.*
+
+# Windows download metadata
+*:Zone.Identifier
+*Zone.Identifier
+
+# Local logs
+*.log

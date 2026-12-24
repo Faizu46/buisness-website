@@ -1,7 +1,7 @@
 /* ==========================================================================
-   Shri Raghavendra Exports — Editorial Luxury Export Design System
-   Palette: Deep Forest Green (#173D2E), Champagne Gold (#C49A45),
-            Ivory (#F7F4EB), Earthy Neutrals
+   Shri Raghavendra Agro Exports — Editorial Export Design System
+   Palette: Deep Forest Green (#173D2E), Harvest Gold (#D4A64A),
+            Warm Ivory (#F7F4EC), Charcoal (#292D28)
    Typography: Cormorant Garamond (Display) + Plus Jakarta Sans (Body/UI)
    ========================================================================== */
 
@@ -12,20 +12,20 @@
   --forest: #173D2E;
   --forest-deep: #0F2A20;
   --forest-soft: #214F3D;
-  --gold: #C49A45;
-  --gold-light: #DFBE77;
-  --gold-text: #85631E;       /* WCAG AA >= 4.5:1 on ivory (#F7F4EB) */
-  --gold-tint: rgba(196, 154, 69, 0.14);
-  --ivory: #F7F4EB;
+  --gold: #D4A64A;
+  --gold-light: #E3C873;
+  --gold-text: #85631E;       /* WCAG AA >= 4.5:1 on warm ivory (#F7F4EC) */
+  --gold-tint: rgba(212, 166, 74, 0.14);
+  --ivory: #F7F4EC;
   --parchment: #FFFDF8;
   --linen: #EDE8DA;
   --stone: #DCD4C2;
 
   /* Text Hierarchy */
-  --ink: #1A221E;
+  --ink: #292D28;
   --ink-muted: #4C5650;
   --ink-subtle: #646E68;
-  --on-dark: #F7F4EB;
+  --on-dark: #F7F4EC;
   --on-dark-muted: rgba(247, 244, 235, 0.78);
   --on-dark-subtle: rgba(247, 244, 235, 0.58);
 
@@ -42,7 +42,7 @@
 
   /* Lines, Elevations, Radii */
   --line: rgba(23, 61, 46, 0.13);
-  --line-gold: rgba(196, 154, 69, 0.36);
+  --line-gold: rgba(212, 166, 74, 0.36);
   --line-dark: rgba(247, 244, 235, 0.14);
   --shadow-sm: 0 8px 24px rgba(15, 42, 32, 0.05);
   --shadow-md: 0 20px 50px rgba(15, 42, 32, 0.09);
@@ -149,6 +149,7 @@ button {
 .container {
   width: min(var(--container-max), calc(100% - 2.5rem));
   margin: 0 auto;
+  min-width: 0;
 }
 
 /* Typography System */
@@ -255,13 +256,13 @@ p {
   background: var(--gold);
   color: var(--forest-deep);
   border-color: var(--gold);
-  box-shadow: 0 10px 28px rgba(196, 154, 69, 0.28);
+  box-shadow: 0 10px 28px rgba(212, 166, 74, 0.28);
 }
 
 .btn--gold:hover:not(:disabled) {
   background: var(--gold-light);
   border-color: var(--gold-light);
-  box-shadow: 0 14px 34px rgba(196, 154, 69, 0.38);
+  box-shadow: 0 14px 34px rgba(212, 166, 74, 0.38);
 }
 
 .btn--outline {
@@ -319,7 +320,7 @@ p {
   color: var(--on-dark-muted);
   font-size: 0.76rem;
   letter-spacing: 0.04em;
-  border-bottom: 1px solid rgba(196, 154, 69, 0.22);
+  border-bottom: 1px solid rgba(212, 166, 74, 0.22);
 }
 
 .top-strip__inner {
@@ -491,7 +492,7 @@ p {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 18% 22%, rgba(196, 154, 69, 0.14), transparent 46%),
+    radial-gradient(circle at 18% 22%, rgba(212, 166, 74, 0.14), transparent 46%),
     radial-gradient(circle at 82% 78%, rgba(15, 42, 32, 0.75), transparent 55%);
   pointer-events: none;
 }
@@ -543,7 +544,7 @@ p {
   overflow: hidden;
   aspect-ratio: 4 / 3;
   box-shadow: var(--shadow-lg);
-  border: 1px solid rgba(196, 154, 69, 0.35);
+  border: 1px solid rgba(212, 166, 74, 0.35);
   background: var(--forest-deep);
 }
 
@@ -578,8 +579,8 @@ p {
   right: -16px;
   width: 68%;
   height: 68%;
-  border-top: 1px solid rgba(196, 154, 69, 0.45);
-  border-right: 1px solid rgba(196, 154, 69, 0.45);
+  border-top: 1px solid rgba(212, 166, 74, 0.45);
+  border-right: 1px solid rgba(212, 166, 74, 0.45);
   border-top-right-radius: var(--radius-md);
   pointer-events: none;
 }
@@ -801,7 +802,7 @@ p {
   left: 1rem;
   background: var(--forest-deep);
   color: var(--ivory);
-  border: 1px solid rgba(196, 154, 69, 0.55);
+  border: 1px solid rgba(212, 166, 74, 0.55);
   padding: 0.38rem 0.82rem;
   border-radius: var(--radius-pill);
   font-size: 0.72rem;
@@ -964,6 +965,9 @@ p {
 
 /* Comparison Matrix */
 .matrix-wrap {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   overflow-x: auto;
   border: 1px solid var(--line-dark);
   border-radius: var(--radius-md);
@@ -1327,7 +1331,7 @@ p {
   outline: none;
   background: var(--parchment);
   border-color: var(--forest);
-  box-shadow: 0 0 0 3px rgba(196, 154, 69, 0.24);
+  box-shadow: 0 0 0 3px rgba(212, 166, 74, 0.24);
 }
 
 .form-control[aria-invalid="true"] {
@@ -1467,7 +1471,7 @@ textarea.form-control {
   border-radius: var(--radius-md);
   overflow: hidden;
   aspect-ratio: 4 / 3;
-  border: 1px solid rgba(196, 154, 69, 0.38);
+  border: 1px solid rgba(212, 166, 74, 0.38);
   box-shadow: var(--shadow-lg);
 }
 
@@ -1563,7 +1567,7 @@ textarea.form-control {
   background: var(--forest-deep);
   color: var(--on-dark-muted);
   padding: 4.5rem 0 2rem;
-  border-top: 1px solid rgba(196, 154, 69, 0.28);
+  border-top: 1px solid rgba(212, 166, 74, 0.28);
 }
 
 .footer-grid {
@@ -1657,7 +1661,7 @@ textarea.form-control {
   padding: 1rem 1.35rem;
   background: var(--forest);
   color: var(--ivory);
-  border-bottom: 1px solid rgba(196, 154, 69, 0.35);
+  border-bottom: 1px solid rgba(212, 166, 74, 0.35);
 }
 
 .pdf-dialog__title {
@@ -1768,7 +1772,7 @@ textarea.form-control {
   transform-origin: left center;
   transform: scaleX(0);
   will-change: transform;
-  box-shadow: 0 0 10px rgba(196, 154, 69, 0.55);
+  box-shadow: 0 0 10px rgba(212, 166, 74, 0.55);
 }
 
 /* Editorial Sliding Marquee Ticker */
@@ -1776,8 +1780,8 @@ textarea.form-control {
   position: relative;
   overflow: hidden;
   background: var(--forest-deep);
-  border-top: 1px solid rgba(196, 154, 69, 0.25);
-  border-bottom: 1px solid rgba(196, 154, 69, 0.25);
+  border-top: 1px solid rgba(212, 166, 74, 0.25);
+  border-bottom: 1px solid rgba(212, 166, 74, 0.25);
   padding: 0.95rem 0;
   user-select: none;
 }
@@ -2174,6 +2178,37 @@ html.js-motion .matrix-wrap.is-visible .matrix-table tbody tr {
 }
 
 @media (max-width: 640px) {
+  .reveal-left,
+  .reveal-right {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .container {
+    width: calc(100% - 1.5rem);
+  }
+
+  .header-inner {
+    gap: 0.5rem;
+  }
+
+  .brand {
+    gap: 0.55rem;
+  }
+
+  .brand__monogram {
+    width: 38px;
+    height: 38px;
+  }
+
+  .brand__name {
+    font-size: 1.05rem;
+  }
+
+  .brand__sub {
+    font-size: 0.58rem;
+  }
+
   .section {
     padding: 4.25rem 0;
   }

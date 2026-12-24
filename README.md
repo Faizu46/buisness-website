@@ -1,6 +1,6 @@
-# Shri Raghavendra Exports — Website
+# Shri Raghavendra Agro Exports — Website
 
-Static B2B export website for **Shri Raghavendra Exports** (registered proprietorship trade name: **Sri Raghavendra Agro Exports**, India), focused on bulk turmeric sourcing coordination through vetted domestic suppliers.
+Static B2B export website for **Shri Raghavendra Agro Exports** (registered proprietorship trade name: **Sri Raghavendra Agro Exports**, India), focused on bulk turmeric sourcing coordination through vetted domestic suppliers.
 
 - **Architecture:** Pure static HTML5, CSS3, and vanilla JavaScript (no framework or build step)
 - **Live Domain:** `https://ragroexports.com`
@@ -13,7 +13,7 @@ Static B2B export website for **Shri Raghavendra Exports** (registered proprieto
 ```text
 .
 ├── index.html                      # Main editorial landing page
-├── styles.css                      # Shared design system (Forest #173D2E, Gold #C49A45, Ivory #F7F4EB)
+├── styles.css                      # Shared design system (Forest #173D2E, Gold #D4A64A, Ivory #F7F4EC)
 ├── script.js                       # Mobile nav, reveals, parallax, PDF dialog, async Web3Forms handler
 ├── favicon.svg                     # Brand monogram favicon
 ├── robots.txt                      # Search crawler directives (excludes /certificates/)
