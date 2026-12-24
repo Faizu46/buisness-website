@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Avoid indexing raw binary certificate PDFs in general web search results
+Disallow: /certificates/
+
+Sitemap: https://ragroexports.com/sitemap.xml
