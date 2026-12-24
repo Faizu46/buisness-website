@@ -1076,11 +1076,12 @@ p {
    ========================================================================== */
 .cert-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 1.5rem;
 }
 
 .cert-card {
+  grid-column: span 2;
   display: flex;
   flex-direction: column;
   background: var(--parchment);
@@ -1090,6 +1091,11 @@ p {
   padding: 1.85rem;
   box-shadow: var(--shadow-sm);
   transition: transform 0.3s var(--ease-editorial), box-shadow 0.3s ease;
+}
+
+.cert-card:nth-child(4),
+.cert-card:nth-child(5) {
+  grid-column: span 3;
 }
 
 .cert-card:hover {
@@ -2141,6 +2147,16 @@ html.js-motion .matrix-wrap.is-visible .matrix-table tbody tr {
     grid-template-columns: 1fr;
   }
 
+  .cert-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cert-card,
+  .cert-card:nth-child(4),
+  .cert-card:nth-child(5) {
+    grid-column: auto;
+  }
+
   .nav-links,
   .header-cta .btn {
     display: none;
@@ -2178,6 +2194,10 @@ html.js-motion .matrix-wrap.is-visible .matrix-table tbody tr {
 }
 
 @media (max-width: 640px) {
+  .cert-grid {
+    grid-template-columns: 1fr;
+  }
+
   .reveal-left,
   .reveal-right {
     opacity: 1 !important;
